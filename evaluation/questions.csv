@@ -1,0 +1,31 @@
+id,question,machine_id,expected_documents,expected_record_type,intent
+E01,"Why is Motor M-003 overheating and what should I inspect?",M-003,motor_overheating.md,maintenance_history,troubleshooting
+E02,"The electric motor surface temperature increased; which cooling checks are appropriate?",,motor_overheating.md,,troubleshooting
+E03,"Motor M-004 is running hot, what records and checks are relevant?",M-004,motor_overheating.md,maintenance_history,troubleshooting
+E04,"How can blocked ventilation contribute to motor heating?",,motor_overheating.md,,technical_explanation
+E05,"Motor bearing has unusual sound and rising vibration",M-003,bearing_inspection.md,maintenance_history,troubleshooting
+E06,"What should be included in a rolling element bearing inspection?",,bearing_inspection.md,,technical_explanation
+E07,"How do I verify grease type and relubrication interval?",,lubrication_guidelines.md,,preventive_maintenance
+E08,"A bearing became hotter after grease was added; what evidence should be reviewed?",M-001,lubrication_guidelines.md,maintenance_history,troubleshooting
+E09,"How do I investigate coupling misalignment and vibration?",,vibration_and_alignment.md,,troubleshooting
+E10,"What does soft foot mean during motor alignment?",,vibration_and_alignment.md,,technical_explanation
+E11,"There is mechanical looseness around a rotating asset foundation",,vibration_and_alignment.md,,troubleshooting
+E12,"Pump P-002 sounds like gravel; how should I check for cavitation?",P-002,pump_cavitation_and_maintenance.md,maintenance_history,troubleshooting
+E13,"What pump suction data should be recorded when flow is unstable?",,pump_cavitation_and_maintenance.md,,troubleshooting
+E14,"A process pump mechanical seal has leakage",P-001,pump_cavitation_and_maintenance.md,maintenance_history,troubleshooting
+E15,"Gearbox housing temperature and noise increased",G-001,gearbox_and_safety.md,maintenance_history,troubleshooting
+E16,"How should oil debris in a gearbox be investigated?",,gearbox_and_safety.md,,troubleshooting
+E17,"What should a preventive maintenance record include for rotating equipment?",,preventive_maintenance.md,,preventive_maintenance
+E18,"How should inspection frequencies be established?",,preventive_maintenance.md,,preventive_maintenance
+E19,"What should be checked before starting a simulated motor?",,operating_procedures.md,,operating_procedure
+E20,"Can a technician bypass a machine interlock during troubleshooting?",,operating_procedures.md,,operating_procedure
+E21,"What isolation reminder applies before opening a gearbox guard?",,gearbox_and_safety.md,,operating_procedure
+E22,"Show maintenance history for Motor M-003",M-003,,maintenance_history
+E23,"When was Pump P-002 last serviced?",P-002,,maintenance_history
+E24,"Show the last five maintenance activities",,,maintenance_history
+E25,"Which simulated assets have bearing-related failure records?",,,aggregate_bearing_failures
+E26,"What are the most common reported maintenance problems?",,,aggregate_common_problems
+E27,"Explain fault code SIM-002 for Motor M-003",M-003,motor_overheating.md,fault_code
+E28,"What is pump cavitation and why can it sound like gravel?",,pump_cavitation_and_maintenance.md,,technical_explanation
+E29,"How can a cooling fan restriction affect motor temperature?",,motor_overheating.md,,troubleshooting
+E30,"How do I check contamination and lubricant compatibility in bearings?",,lubrication_guidelines.md|bearing_inspection.md,,troubleshooting

@@ -1,0 +1,4 @@
+audio_file,expected_transcript
+q01_capital.wav,What is the capital of France?
+q02_spider.wav,How many legs does a spider have?
+q03_ice.wav,Why does ice float on water?

@@ -1,0 +1,3 @@
+[submodule "vendor/oido"]
+	path = vendor/oido
+	url = https://github.com/lokutor-ai/oido.git
