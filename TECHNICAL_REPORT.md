@@ -1,4 +1,4 @@
-# Industrial Voice Assistant — Validation Report
+# Industrial Voice Assistant
 
 **Core validation:** 2026-11-20; **packaging checks:** 2026-11-27
 **Host:** Windows 11 x64, Python 3.13.0, MinGW.org GCC 6.3.0 (32-bit compiler)
