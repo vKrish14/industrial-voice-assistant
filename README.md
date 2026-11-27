@@ -116,10 +116,3 @@ Results are in `evaluation/results.csv`, `evaluation/benchmark_summary.md`, `eva
 - **Qwen fails:** check `llama-server.log`, free RAM, and the local path under Phase 2. This reused model is intentionally not overwritten.
 - **Wrong asset selected:** clear the selection and select the correct ID; asset-specific requests do not silently default to an asset.
 
-## Known limits
-
-- No actual factory manuals, sensors, machine telemetry, maintenance records, or manufacturer tolerances were supplied. Starter documents are generic original guidance and all work orders are synthetic.
-- The dataset is small and authored for demonstration; retrieval metrics only measure the 30 labeled questions. They do not prove industrial technical correctness.
-- The selected existing 0.6B Qwen can produce shallow or malformed answers. JSON structure is validated, but expert review is still needed; no automated correctness benchmark is claimed.
-- Only three existing generated WAVs are available for ASR WER; the host compatibility shim is specific to this Windows build and is not part of the ESP32 firmware.
-- A true no-network/disconnected-Wi-Fi run, live human microphone turn, manual TTS listening check, and human-reviewed LLM correctness scoring remain explicit acceptance checks.
