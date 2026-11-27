@@ -1,4 +1,4 @@
 audio_file,expected_transcript,actual_transcript,reference_words,edit_errors,wer,asr_cli_seconds,total_wall_seconds,normalized_wav
-q01_capital.wav,What is the capital of France?,what is the capital of france,6,0,0.0,1.008,1.013,q01_capital_16k.wav
-q02_spider.wav,How many legs does a spider have?,how many legs does a spider have,7,0,0.0,1.238,1.242,q02_spider_16k.wav
-q03_ice.wav,Why does ice float on water?,why does eyes float on water,6,1,0.1667,1.041,1.046,q03_ice_16k.wav
+q01_capital.wav,What is the capital of France?,what is the capital of france,6,0,0.0,1.132,1.136,q01_capital_16k.wav
+q02_spider.wav,How many legs does a spider have?,how many legs does a spider have,7,0,0.0,1.18,1.186,q02_spider_16k.wav
+q03_ice.wav,Why does ice float on water?,why does eyes float on water,6,1,0.1667,1.105,1.111,q03_ice_16k.wav

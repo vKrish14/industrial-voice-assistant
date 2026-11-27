@@ -47,7 +47,7 @@ The user-facing single-command start and stop scripts are `scripts/start.ps1` an
 |---|---|---|
 | Setup and native Oído build | Setup completed; CLI built into app-local `bin`. | Measured build result |
 | Unit tests | 9/9 passed, including regression check that synthetic history cannot become a current fault diagnosis. | Measured |
-| ASR | Existing 3 WAVs, 19 reference words: corpus WER 1/19 = 0.0526; mean CLI CPU time 1.096 s; median total wall time 1.046 s. q01 and q02 exact; q03 “ice” became “eyes” (1 substitution). | Measured, very small dataset |
+| ASR | Existing 3 WAVs, 19 reference words: corpus WER 1/19 = 0.0526; mean CLI CPU time 1.139 s; median total wall time 1.136 s. q01 and q02 exact; q03 “ice” became “eyes” (1 substitution). | Measured, very small dataset |
 | Audio upload → Oído API | q01 WAV accepted and normalized to 16 kHz mono PCM16; transcript `what is the capital of france`; endpoint-reported ASR 712.78 ms. | Measured |
 | Hybrid retrieval | 30 authored labeled queries: hit rate 1.000, mean precision@6 0.401, mean recall@6 1.000, MRR 0.928, median retrieval wall time 6.96 ms. | Measured on this host and small corpus |
 | Combined troubleshooting API | Motor M-003 overheating query returned sources and structured records; final response states that the current cause is not established. One observed API end-to-end call took 6.34 s; retrieval 235.6 ms; LLM 6.1 ms (endpoint timing excludes some orchestration overhead). | Measured single run |
