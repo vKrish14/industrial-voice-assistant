@@ -1,6 +1,6 @@
 # Offline Industrial Voice Assistant
 
-A laptop-only simulated rotating-machinery maintenance assistant. It records or accepts audio, transcribes with the preserved Oído host engine, parses the query and asset, combines FAISS semantic retrieval with BM25 keyword search and metadata constraints, queries local SQLite using fixed parameterized SQL, prompts the preserved local Qwen model, and can synthesize speech and export a PDF report. The browser and all model servers bind to loopback. The dashboard is explicit that the seeded factory records are synthetic and that no live equipment is connected.
+MANTIS: A PC simulated rotating-machinery maintenance assistant. It records or accepts audio, transcribes with the preserved Oído host engine, parses the query and asset, combines FAISS semantic retrieval with BM25 keyword search and metadata constraints, queries local SQLite using fixed parameterized SQL, prompts the preserved local Qwen model, and can synthesize speech and export a PDF report. The browser and all model servers bind to loopback. The dashboard is explicit that the seeded factory records are synthetic and that no live equipment is connected.
 
 This is a fully integrated academic demonstration stack, not a certified maintenance system. It cannot authorize work, diagnose a real machine, access live sensors, or replace site procedures and OEM manuals. Verify all information with the actual machine documentation and qualified site personnel.
 
