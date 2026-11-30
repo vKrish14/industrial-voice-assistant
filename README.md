@@ -112,13 +112,16 @@ Run the three existing Oído sample transcripts against their Phase 1 reference 
 Results are in `evaluation/results.csv`, `evaluation/benchmark_summary.md`, `evaluation/asr_results.csv`, and `validation_results.txt`. See [TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) for measured integration checks, asset hashes, offline-test limits and the final recommendation. Latencies are this host's single-run measurements, not an industrial performance guarantee.
 
 Recommended Hardware:
+
 Current demo has three main model files totaling about 562 MB (536 MiB):
 - Qwen3 0.6B Q4_K_M: 484.2 MB
 - Oído ASR: 14.0 MB
 - Piper voice: 63.5 MB
 
 Recommended single-board computer for the full demo: Raspberry Pi 5 with 16 GB RAM, active cooling, a quality power supply, and at least a 128 GB SSD. Raspberry Pi 5 is available with up to 16 GB RAM and supports an NVMe SSD via an M.2 HAT+
+
 https://www.raspberrypi.com/products/raspberry-pi-5/
+
 https://www.raspberrypi.com/documentation/accessories/ssds.html
 
 ## Troubleshooting
