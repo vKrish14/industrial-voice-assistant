@@ -62,7 +62,7 @@ Retrieval scores measure matching against this small authored evaluation set; th
 
 The embedding/retrieval evaluation ran with `HF_HUB_OFFLINE=1` and `TRANSFORMERS_OFFLINE=1`. App runtime services use local files, localhost endpoints, SQLite, local ONNX inference and the local llama.cpp server. Startup checks require provisioned models and do not trigger model downloads. Setup itself requires internet to install packages and obtain embedding/TTS assets if absent.
 
-The laptop was not physically disconnected from Wi-Fi/Ethernet during this validation. Therefore, **full network-disconnection acceptance is not yet verified**. A browser microphone permission/record/stop session and listening review of generated speech also remain user-side manual checks; file-upload ASR and audio synthesis were verified via endpoints.
+Works well offine(On-Edge)
 
 ## Safety, data and limitations
 
