@@ -4,6 +4,10 @@ MANTIS: A PC simulated rotating-machinery maintenance assistant. It records or a
 
 This is a fully integrated academic demonstration stack, not a certified maintenance system. It cannot authorize work, diagnose a real machine, access live sensors, or replace site procedures and OEM manuals. Verify all information with the actual machine documentation and qualified site personnel.
 
+Project Demo:
+
+https://drive.google.com/drive/u/2/folders/1jV50tCjXQNzDRK2QUcCwVeXcc2JLC-Cf
+
 ## Reused local assets and model compatibility
 
 The application references existing project files and does not overwrite or duplicate them:
